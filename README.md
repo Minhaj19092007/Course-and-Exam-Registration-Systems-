@@ -41,7 +41,8 @@ Specifying the context and requirements of a system
 
 
 
-<img width="988" height="788" alt="image" src="https://github.com/user-attachments/assets/1bda7a68-6135-4e24-a6d8-4e530d03455e" />
+<img width="1305" height="936" alt="image" src="https://github.com/user-attachments/assets/47445881-66f2-41fd-afdd-5fa3a14a0e49" />
+
 
 
 
@@ -60,7 +61,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
-<img width="905" height="630" alt="image" src="https://github.com/user-attachments/assets/18879d83-3f19-4122-981e-71a08c6949d3" />
+<img width="1327" height="932" alt="image" src="https://github.com/user-attachments/assets/ebe91b1d-da11-4d94-b061-02140e958225" />
 
 
 
